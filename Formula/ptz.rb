@@ -7,15 +7,15 @@ class Ptz < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/rasmus105/ptz/releases/download/v0.5.1/ptz-0.5.1-aarch64-macos.tar.gz"
-      sha256 "45c2fe798aed808d696d913292073a895495f67e5a088e22723527abebaff13d"
+      url "https://github.com/rasmus105/ptz/releases/download/v0.5.2/ptz-0.5.2-aarch64-macos.tar.gz"
+      sha256 "ce299e0df491835abf0bde221ec472ef1af288282a6ff2939f832c1778f47bbf"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/rasmus105/ptz/releases/download/v0.5.1/ptz-0.5.1-x86_64-linux.tar.gz"
-      sha256 "1e970b4fcc0fd476e211c3c93601ed734004a01e71f53cad32e15ee082012ff9"
+      url "https://github.com/rasmus105/ptz/releases/download/v0.5.2/ptz-0.5.2-x86_64-linux.tar.gz"
+      sha256 "f3bde540c46560033e1d781493188cb2f056162430539812585c054c4cb45940"
     end
   end
 
